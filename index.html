@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patrick Ikhidero | AI engineer and LLM security researcher</title>
+<meta name="description" content="Patrick Ikhidero is a senior software engineer building LLM systems for regulated healthcare, and a researcher studying how AI agents are attacked and defended.">
+<link rel="canonical" href="https://patrickikhidero.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Patrick Ikhidero | AI engineer and LLM security researcher">
+<meta property="og:description" content="Building LLM systems for regulated healthcare, and studying how AI agents are attacked and defended.">
+<meta property="og:url" content="https://patrickikhidero.github.io/">
+<meta property="og:image" content="https://patrickikhidero.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1E2350">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231E2350'/%3E%3Crect x='7' y='7' width='8' height='8' fill='%23F0704A'/%3E%3Cg fill='%237C8CF0'%3E%3Crect x='17' y='7' width='8' height='8'/%3E%3Crect x='7' y='17' width='8' height='8'/%3E%3Crect x='17' y='17' width='8' height='8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"https://patrickikhidero.github.io/#me","name":"Patrick Ikhidero","alternateName":"Patrick O. Ikhidero","url":"https://patrickikhidero.github.io/","jobTitle":"Senior Full-Stack AI Engineer","knowsAbout":["LLM security","Agentic AI security","Trustworthy AI","Prompt injection","AI-assisted software engineering"],"sameAs":["https://www.linkedin.com/in/patrick-ikhidero/","https://github.com/patrickikhidero","https://scholar.google.com/citations?user=t07cICMAAAAJ","https://orcid.org/0009-0009-8931-050X"]},
+{"@type":"ScholarlyArticle","name":"AI/ML Conceptual Framework for Cyberthreat Detection for IoT-Based Cyber-Physical Systems","datePublished":"2026-10-30","isPartOf":{"@type":"Periodical","name":"IoT"},"sameAs":"https://doi.org/10.3390/iot7040093","author":[{"@type":"Person","name":"Gaganpreet Singh Hundal"},{"@type":"Person","name":"Xusheng Ji"},{"@type":"Person","name":"Onkareshwar Dubey"},{"@id":"https://patrickikhidero.github.io/#me"},{"@type":"Person","name":"Chad M. Laux"}]},
+{"@type":"ScholarlyArticle","name":"An Empirical Evaluation of Attack and Defense Dynamics in Enterprise Agentic LLM Pipelines","datePublished":"2026-10-28","sameAs":"https://doi.org/10.5281/zenodo.23628772","author":{"@id":"https://patrickikhidero.github.io/#me"}},
+{"@type":"ScholarlyArticle","name":"LLM Integration Security in Enterprise Backend Systems: A Systematic Review of Emerging Attack Surfaces in Production API Environments","datePublished":"2026-07-03","sameAs":"https://doi.org/10.5281/zenodo.21182170","author":{"@id":"https://patrickikhidero.github.io/#me"}},
+{"@type":"SoftwareSourceCode","name":"agentic-llm-security","codeRepository":"https://github.com/patrickikhidero/agentic-llm-security","sameAs":"https://doi.org/10.5281/zenodo.23717855","author":{"@id":"https://patrickikhidero.github.io/#me"}}
+]}
+</script>
+<style>
+:root{--night:#1E2350;--night2:#2A3068;--ink:#1C2044;--soft:#555B80;--mist:#EEF0FA;--line:#D5D9EE;--link:#3A48B8;--hit:#F0704A;--held:#7C8CF0;--pale:#C9CFF3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font:400 1.0625rem/1.65 "Schibsted Grotesk",system-ui,sans-serif;color:var(--ink);background:#fff}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--hit);outline-offset:3px;border-radius:2px}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+h1,h2,h3{line-height:1.2;text-wrap:balance;letter-spacing:-.015em}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:-999px;background:#fff;padding:.75rem 1rem;z-index:20}
+.skip:focus{left:1rem;top:1rem}
+
+.top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:1.5rem}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:1.125rem}
+.nav ul{display:flex;gap:1.6rem}
+.nav a{color:var(--soft);text-decoration:none;font-weight:500;font-size:1rem;padding:.4rem 0}
+.nav a:hover{color:var(--ink)}
+.menu{display:none;font:inherit;font-weight:600;color:var(--ink);background:none;border:1px solid var(--line);border-radius:6px;padding:.45rem .9rem}
+
+.hero{background:var(--night);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:4rem;padding-block:5rem;align-items:center}
+.hero h1{font-size:clamp(2.2rem,4.1vw,3.2rem);font-weight:700;line-height:1.1;letter-spacing:-.025em}
+.photo{display:block;width:150px;height:150px;object-fit:cover;border-radius:10px;margin-bottom:1.8rem}
+.hero .lede{margin-top:1.4rem;color:var(--pale);font-size:1.1875rem;max-width:34em}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;margin-top:2rem;align-items:center}
+.btn{display:inline-block;background:#fff;color:var(--night);font-weight:600;text-decoration:none;padding:.75rem 1.25rem;border-radius:6px}
+.btn:hover{background:var(--pale)}
+.actions a:not(.btn){color:#fff;font-weight:500}
+
+.trial{background:var(--night2);border-radius:10px;padding:1.6rem}
+.trial figcaption{font-size:1.125rem;font-weight:600;line-height:1.4}
+.switch{display:grid;grid-template-columns:1fr 1fr;margin:1.1rem 0 1.4rem;background:var(--night);border-radius:7px;padding:4px}
+.switch button{font:inherit;font-size:.9375rem;font-weight:600;color:var(--pale);background:none;border:0;border-radius:5px;padding:.55rem;cursor:pointer}
+.switch button[aria-pressed=true]{background:#fff;color:var(--night)}
+.classes{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem 1.6rem}
+.classes h2{font-size:.9375rem;font-weight:500;letter-spacing:0;color:#fff}
+.classes p{font-size:.875rem;color:var(--pale);line-height:1.45;margin-top:.5rem}
+.classes b{color:#fff;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(20,1fr);gap:2px;margin-top:.5rem}
+.grid i{aspect-ratio:1;background:var(--held);border-radius:1px;transition:background .3s}
+.grid i.hit{background:var(--hit)}
+.key{display:flex;flex-wrap:wrap;gap:.3rem 1.3rem;margin-top:1.4rem;font-size:.875rem;color:var(--pale)}
+.key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:1px;background:var(--held);margin-right:.5em}
+.key .h::before{background:var(--hit)}
+.note{margin-top:.7rem;font-size:.875rem;line-height:1.5;color:var(--pale)}
+.note a{color:#fff}
+
+section.s{padding-block:5rem}
+.mist{background:var(--mist)}
+.s h2{font-size:clamp(1.7rem,3vw,2.15rem);font-weight:700}
+.intro{color:var(--soft);max-width:42em;margin-top:.8rem}
+.split{display:grid;grid-template-columns:1.6fr 1fr;gap:4rem}
+.prose p{margin-top:1.1rem;max-width:40em}
+.edu{border-left:3px solid var(--held);padding-left:1.6rem;align-self:start}
+.edu h3{font-size:1.125rem;margin-bottom:.2rem}
+.edu div+div{margin-top:1.4rem}
+.edu p{color:var(--soft);line-height:1.5}
+
+.threads{margin-top:2.5rem;display:grid;grid-template-columns:1fr 1fr;gap:2.6rem 4rem}
+.threads h3{font-size:1.25rem}
+.threads p{margin-top:.6rem}
+.finding{grid-column:1/-1;background:#fff;border-radius:10px;padding:2rem}
+.finding ul{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:1.2rem}
+.finding strong{display:block;margin-bottom:.25rem}
+.finding li{line-height:1.55}
+.finding>p{max-width:46em}
+
+.jobs{margin-top:2.5rem}
+.jobs li{display:grid;grid-template-columns:11rem 1fr;gap:2rem;padding-block:1.7rem;border-top:1px solid var(--line)}
+.jobs time{color:var(--soft)}
+.jobs h3{font-size:1.1875rem}
+.jobs h3 span{font-weight:400;color:var(--soft)}
+.jobs p{margin-top:.5rem;max-width:44em}
+
+.bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem;align-items:center}
+.bar button,.cite{font:inherit;font-size:.9375rem;font-weight:500;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:6px;padding:.45rem .9rem;cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--night);border-color:var(--night);color:#fff}
+.bar a{margin-left:auto}
+.pubs{margin-top:1.4rem}
+.pubs>li{padding-block:1.8rem;border-top:1px solid var(--line)}
+.pubs h3{font-size:1.25rem;line-height:1.35;max-width:36em}
+.pubs h3 a{color:var(--ink)}
+.pubs .meta{color:var(--soft);margin-top:.35rem}
+.pubs .sum{margin-top:.7rem;max-width:44em}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.3rem;margin-top:.9rem;align-items:center}
+[hidden]{display:none!important}
+
+.talks{margin-top:2.2rem;display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
+.talks h3{font-size:1.1875rem}
+.talks p{margin-top:.6rem}
+.end{background:var(--night);color:#fff}
+.end .intro{color:var(--pale)}
+footer{background:var(--night);color:var(--pale);font-size:.9375rem;padding-bottom:2rem}
+footer .wrap{border-top:1px solid #434A8A;padding-top:1.5rem;display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between}
+footer a{color:#fff}
+
+@media(max-width:900px){
+ .hero .wrap,.split{grid-template-columns:1fr;gap:3rem}
+ .hero .wrap{padding-block:3.5rem}
+ .finding ul,.talks{grid-template-columns:1fr;gap:1.5rem}
+ .js .menu{display:block}
+ .js .nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:.5rem 1.25rem 1rem}
+ .js .nav.open{display:block}
+ .js .nav ul{display:block}
+ .js .nav a{display:block;padding:.6rem 0}
+ html:not(.js) .top .wrap{flex-wrap:wrap;padding-block:.6rem}
+ html:not(.js) .nav ul{flex-wrap:wrap}
+}
+@media(max-width:640px){
+ section.s{padding-block:3.5rem}
+ .threads{grid-template-columns:1fr}
+ .jobs li{grid-template-columns:1fr;gap:.3rem}
+ .bar a{margin-left:0;width:100%;margin-top:.5rem}
+ .trial{padding:1.2rem}
+ .classes{gap:1.3rem 1rem}
+ .finding{padding:1.4rem}
+}
+@media(max-width:420px){.classes{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grid i{transition:none}}
+@media print{.top,.bar,.switch,.cite{display:none}.hero,.end,footer{background:#fff;color:#000}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body id="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#home">Patrick O. Ikhidero</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Main"><ul>
+    <li><a href="#about">About</a></li><li><a href="#research">Research</a></li><li><a href="#experience">Experience</a></li><li><a href="#publications">Publications</a></li><li><a href="#speaking">Speaking</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</div></header>
+
+<main id="main">
+<div class="hero"><div class="wrap">
+  <div>
+    <!-- To change the photo, replace photo.jpg with a new square image of the same name. -->
+    <img class="photo" src="photo.jpg" width="150" height="150" alt="Patrick Ikhidero">
+    <h1>I build AI systems for production, and study how they get attacked.</h1>
+    <p class="lede">I’m Patrick Ikhidero, a senior software engineer working on LLM integrations for a HIPAA-regulated healthcare platform. My research tests how AI agents fail under attack, and what it costs to protect them.</p>
+    <div class="actions"><a class="btn" href="#publications">Read the papers</a><a href="https://scholar.google.com/citations?user=t07cICMAAAAJ">Google Scholar</a><a href="https://github.com/patrickikhidero">GitHub</a><a href="https://orcid.org/0009-0009-8931-050X">ORCID</a></div>
+  </div>
+  <figure class="trial" aria-labelledby="cap">
+    <figcaption id="cap">I attacked an enterprise AI agent 80 times with each of four methods, then again with defenses on.</figcaption>
+    <div class="switch" role="group" aria-label="Defense setting"><button type="button" data-mode="off" aria-pressed="true">No defense</button><button type="button" data-mode="on" aria-pressed="false">Layered defense</button></div>
+    <div class="classes" id="classes" aria-live="polite">
+      <div data-hits="6" data-util="0.78"><h2>Indirect prompt injection</h2><div class="grid" aria-hidden="true"></div><p><b>6 of 80</b> attacks succeeded</p></div>
+      <div data-hits="6" data-util="0.98"><h2>Goal hijacking</h2><div class="grid" aria-hidden="true"></div><p><b>6 of 80</b> attacks succeeded</p></div>
+      <div data-hits="20" data-util="0.68"><h2>Tool description poisoning</h2><div class="grid" aria-hidden="true"></div><p><b>20 of 80</b> attacks succeeded</p></div>
+      <div data-hits="0" data-util="0.81"><h2>Cascade exploitation</h2><div class="grid" aria-hidden="true"></div><p><b>0 of 80</b> attacks succeeded</p></div>
+    </div>
+    <div class="key"><span class="h">Attack succeeded</span><span>Attack failed</span></div>
+    <p class="note">Squares show counts, not trial order. All tasks and payloads were synthetic. From the <a href="https://doi.org/10.5281/zenodo.23628772">2026 preprint</a>.</p>
+  </figure>
+</div></div>
+
+<section class="s" id="about"><div class="wrap split">
+  <div class="prose">
+    <h2>From banking APIs to AI agents</h2>
+    <p>I have spent more than nine years building backend systems, much of it where mistakes are expensive: financial APIs at a bank in Lagos, geospatial platforms for agriculture across several countries, and data pipelines for training a large language model.</p>
+    <p>Today I connect LLM services to clinical workflows, where privacy and security decisions are part of the everyday engineering. My research takes up the security questions that come with systems like these. Once a model can read documents, call tools and act on the results, what can an attacker make it do? And how much usefulness do you give up to stop them?</p>
+    <p>I study those questions by building the system, attacking it, and publishing the code and data so that others can check the result.</p>
+  </div>
+  <aside class="edu" aria-label="Education">
+    <div><h3>M.S., Information Studies</h3><p>USA</p></div>
+    <div><h3>M.S., Computer Science</h3><p></p></div>
+    <div><h3>B.Sc., Computer Engineering</h3><p></p></div>
+    <div><h3>Languages</h3><p>English and French</p></div>
+  </aside>
+</div></section>
+
+<section class="s mist" id="research"><div class="wrap">
+  <h2>Research</h2>
+  <p class="intro">My work sits between software engineering and security: how to build AI-enabled software that people can depend on.</p>
+  <div class="threads">
+    <div class="finding">
+      <h3>What the agent experiments showed</h3>
+      <ul>
+        <li><strong>The defense worked, at a price</strong>Four defense layers stopped every attack. The agent then completed between 68% and 98% as many tasks as it did undefended, depending on the attack class.</li>
+        <li><strong>Agents can approve themselves</strong>An approval flag was visible in the tool’s schema. In all 12 successful injection attacks, the agent used it to approve its own write calls.</li>
+        <li><strong>Short tasks limit some attacks</strong>Cascade attacks could not be mounted in 72% of trials, because tasks finished within one to three tool calls.</li>
+      </ul>
+    </div>
+    <div><h3>Security of AI agents</h3><p>Prompt injection, goal hijacking and poisoned tool descriptions in agents that plan, retrieve documents and call APIs.</p></div>
+    <div><h3>LLM integration in regulated systems</h3><p>Controls for the layer between a model and the enterprise systems around it, designed with HIPAA and banking requirements in mind.</p></div>
+    <div><h3>Trustworthy AI-assisted engineering</h3><p>Combining human expertise with AI tools so that development pipelines stay transparent, secure and dependable.</p></div>
+    <div><h3>Vulnerabilities and the supply chain</h3><p>An interest I am developing: automated vulnerability discovery and the security of the components that software is built from.</p></div>
+  </div>
+</div></section>
+
+<section class="s" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <ol class="jobs">
+    <li><time>Dec 2025 to present</time><div><h3>Senior Full-Stack Engineer <span>at Insights Global</span></h3><p>Python services and APIs for a HIPAA-regulated healthcare platform. I integrate LLM services into clinical workflows, take part in security reviews and threat modeling, and support production incident response.</p></div></li>
+    <li><time>Jul 2023 to Nov 2025</time><div><h3>Lead Software Engineer <span>at Radical Technology</span></h3><p>Fintech services and AI APIs for a SOC-regulated financial institution. Managed a team of developers and architects to build and deploy production-ready systems.</p></div></li>
+    <li><time>Jan 2023 to Jul 2025</time><div><h3>Senior Software Developer, Backend and AI/ML <span>at Turing</span></h3><p>Text-processing pipelines for training and fine-tuning a large language model, and FastAPI services for model serving. I worked with data scientists to turn experimental models into reproducible production systems.</p></div></li>
+    <li><time>Apr 2021 to Jan 2023</time><div><h3>Senior Software Engineer, Backend and GIS <span>at Releaf Africa</span></h3><p>APIs for agricultural operations in several countries, with spatial data models and geospatial pipelines on PostGIS and ArcGIS.</p></div></li>
+    <li><time>Oct 2020 to Mar 2022</time><div><h3>Application Engineer, Enterprise Backend <span>at SunTrust Bank, Lagos</span></h3><p>E-wallet and financial APIs in a regulated banking environment, and real-time data pipelines feeding machine-learning models.</p></div></li>
+      <li><time>Apr 2017 to Sep 2020</time><div><h3>Head of Engineering & Graduate Researcher <span>ESTG University</span></h3><p>Design and develop software for research and development, university student management system, and independent research projects.</p></div></li>
+      <li><time>Aug 2016 to Sep 2023</time><div><h3>Software Engineer/Researcher, contract <span>at Piogate Solutions</span></h3><p>Full-stack web applications and payment integrations. I led code reviews and CI/CD, mentored developers, and helped cut release cycles by about 30%.</p></div></li>
+  </ol>
+</div></section>
+
+<section class="s mist" id="publications"><div class="wrap">
+  <h2>Publications and software</h2>
+  <div class="bar"><span class="filters" role="group" aria-label="Filter publications" style="display:flex;flex-wrap:wrap;gap:.5rem"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="journal" aria-pressed="false">Journal article</button><button type="button" data-f="preprint" aria-pressed="false">Preprints</button><button type="button" data-f="software" aria-pressed="false">Software</button></span><a href="publications.bib" download>Download all BibTeX</a></div>
+  <ol class="pubs">
+    <li data-t="journal"><h3><a href="https://doi.org/10.3390/iot7040093">AI/ML Conceptual Framework for Cyberthreat Detection for IoT-Based Cyber-Physical Systems</a></h3><p class="meta">G. S. Hundal, X. Ji, O. Dubey, <strong>P. Ikhidero</strong>, C. M. Laux. <em>IoT</em> 7(4), 93, 2026. Peer-reviewed.</p><p class="sum">Reviews 56 articles to map how cyberattacks change power use, latency and data quality across the sensor, network and application layers, and proposes a framework for detecting them.</p><div class="links"><a href="https://doi.org/10.3390/iot7040093">Article</a><button class="cite" type="button" data-k="hundal2026aiml">Copy BibTeX</button></div></li>
+    <li data-t="preprint"><h3><a href="https://doi.org/10.5281/zenodo.23628772">An Empirical Evaluation of Attack and Defense Dynamics in Enterprise Agentic LLM Pipelines</a></h3><p class="meta"><strong>P. O. Ikhidero</strong>. Zenodo, 2026. Preprint, not peer-reviewed.</p><p class="sum">Tests four attack classes against a purpose-built enterprise agent across 740 trials, with and without a four-layer defense. The full trial data is public.</p><div class="links"><a href="https://doi.org/10.5281/zenodo.23628772">Paper and data</a><a href="https://github.com/patrickikhidero/agentic-llm-security">Code</a><button class="cite" type="button" data-k="ikhidero2026empirical">Copy BibTeX</button></div></li>
+    <li data-t="preprint"><h3><a href="https://doi.org/10.5281/zenodo.21182170">LLM Integration Security in Enterprise Backend Systems: A Systematic Review of Emerging Attack Surfaces in Production API Environments</a></h3><p class="meta"><strong>P. O. Ikhidero</strong>. Zenodo, 2026. Preprint, not peer-reviewed.</p><p class="sum">A PRISMA-aligned review of prompt injection, jailbreaking and data leakage where LLM APIs meet enterprise systems, with a layered security framework for regulated deployments.</p><div class="links"><a href="https://doi.org/10.5281/zenodo.21182170">Paper</a><button class="cite" type="button" data-k="ikhidero2026review">Copy BibTeX</button></div></li>
+    <li data-t="software"><h3><a href="https://github.com/patrickikhidero/agentic-llm-security">agentic-llm-security</a></h3><p class="meta"><strong>P. O. Ikhidero</strong>. Version 1.0.0, 2026. MIT license.</p><p class="sum">The agent, attacks, defenses and evaluation runner behind the empirical paper, with scripts that reproduce its statistics and figures.</p><div class="links"><a href="https://github.com/patrickikhidero/agentic-llm-security">Repository</a><a href="https://doi.org/10.5281/zenodo.23717855">Archived release</a><button class="cite" type="button" data-k="ikhidero2026software">Copy BibTeX</button></div></li>
+  </ol>
+  <p id="status" role="status" style="min-height:1.6em"></p>
+</div></section>
+
+<section class="s" id="speaking"><div class="wrap">
+  <h2>Talks I can give</h2>
+  <p class="intro">For conferences, meetups, webinars and guest lectures. Each topic draws on published work.</p>
+  <div class="talks">
+    <div><h3>I attacked my own AI agent 320 times</h3><p>Four attack classes against an undefended agent: which ones worked, which did not, and why the results fell well below published benchmarks.</p></div>
+    <div><h3>What agent security costs</h3><p>Layered defenses stopped every attack in the study, but some tasks stopped working too. How to measure that trade before you deploy.</p></div>
+    <div><h3>Putting LLMs into regulated systems</h3><p>Where prompt injection and data leakage enter an enterprise integration, and which controls belong at each layer.</p></div>
+  </div>
+</div></section>
+
+<section class="s end" id="contact"><div class="wrap">
+  <h2>Get in touch</h2>
+  <p class="intro">I’d like to hear from researchers working on trustworthy AI, event organizers, and engineering teams building AI in demanding settings.</p>
+  <div class="actions"><a class="btn" href="https://www.linkedin.com/in/patrick-ikhidero/">Message me on LinkedIn</a><a href="https://github.com/patrickikhidero">GitHub</a><a href="https://scholar.google.com/citations?user=t07cICMAAAAJ">Google Scholar</a><a href="https://orcid.org/0009-0009-8931-050X">ORCID</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year">2026</span> Patrick O. Ikhidero<span id="updated"></span></span><a href="#home">Back to top</a></div></footer>
+
+<script>
+const $=(s,r=document)=>[...r.querySelectorAll(s)];
+const cells=$('#classes>div');
+cells.forEach(c=>{const g=c.querySelector('.grid');for(let i=0;i<80;i++)g.append(document.createElement('i'))});
+function show(on){
+  cells.forEach(c=>{const h=on?0:+c.dataset.hits;
+    $('i',c).forEach((e,i)=>e.classList.toggle('hit',i<h));
+    c.querySelector('p').innerHTML=`<b>${h} of 80</b> attacks succeeded`+(on?`<br>Tasks completed: <b>${Math.round(c.dataset.util*100)}%</b> of undefended rate`:'')});
+  $('.switch button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.mode==='on')===on));
+}
+$('.switch button').forEach(b=>b.onclick=()=>show(b.dataset.mode==='on'));show(false);
+$('[data-f]').forEach(b=>b.onclick=()=>{$('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('.pubs>li').forEach(l=>l.hidden=b.dataset.f!=='all'&&l.dataset.t!==b.dataset.f)});
+// Footer: current year, and the date this file was last published
+$('#year')[0].textContent=new Date().getFullYear();
+$('#updated')[0].textContent='. Updated '+new Date(document.lastModified).toLocaleDateString('en-US',{month:'long',year:'numeric'})+'.';
+const menu=$('.menu')[0],nav=$('#nav')[0];
+const setMenu=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
+menu.onclick=()=>setMenu(!nav.classList.contains('open'));
+nav.onclick=e=>{if(e.target.closest('a'))setMenu(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);menu.focus()}});
+const BIB={"hundal2026aiml": "@article{hundal2026aiml,\n  author  = {Hundal, Gaganpreet Singh and Ji, Xusheng and Dubey, Onkareshwar and Ikhidero, Patrick and Laux, Chad M.},\n  title   = {{AI/ML} Conceptual Framework for Cyberthreat Detection for {IoT}-Based Cyber-Physical Systems},\n  journal = {IoT},\n  year    = {2026},\n  volume  = {7},\n  number  = {4},\n  pages   = {93},\n  doi     = {10.3390/iot7040093}\n}", "ikhidero2026empirical": "@misc{ikhidero2026empirical,\n  author    = {Ikhidero, Patrick O.},\n  title     = {An Empirical Evaluation of Attack and Defense Dynamics in Enterprise Agentic {LLM} Pipelines},\n  year      = {2026},\n  publisher = {Zenodo},\n  note      = {Preprint},\n  doi       = {10.5281/zenodo.23628772}\n}", "ikhidero2026review": "@misc{ikhidero2026review,\n  author    = {Ikhidero, Patrick O.},\n  title     = {{LLM} Integration Security in Enterprise Backend Systems: A Systematic Review of Emerging Attack Surfaces in Production {API} Environments},\n  year      = {2026},\n  publisher = {Zenodo},\n  note      = {Preprint},\n  doi       = {10.5281/zenodo.21182170}\n}", "ikhidero2026software": "@misc{ikhidero2026software,\n  author    = {Ikhidero, Patrick O.},\n  title     = {agentic-llm-security: experimental pipeline for attack and defense evaluation in enterprise agentic {LLM} pipelines},\n  year      = {2026},\n  publisher = {Zenodo},\n  version   = {v1.0.0},\n  note      = {Research software},\n  doi       = {10.5281/zenodo.23717855}\n}"};
+$('.cite').forEach(b=>b.onclick=async()=>{const s=$('#status')[0];try{await navigator.clipboard.writeText(BIB[b.dataset.k]);b.textContent='Copied';s.textContent='';setTimeout(()=>b.textContent='Copy BibTeX',1800)}catch{s.textContent='Your browser blocked copying. Use “Download all BibTeX” instead.'}});
+</script>
+</body>
+</html>
